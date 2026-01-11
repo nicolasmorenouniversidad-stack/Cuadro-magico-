@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="cuadro_magico" version="0.1.3">
+ <settings>
+  <title>Cuadro magico</title>
+  <revision description="created" date="9/12/25" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="Cuadro magico" />
+ </sequence>
+ <activities>
+  <activity class="@puzzles.ExchangePuzzle" name="Cuadro magico" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Segoe Print" size="26" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡Completa el cuadro magico!</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Segoe Print" size="26" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡Felicidades, lo lograste!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="Menu-resized.jpg" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" transparent="true" border="false" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="4" cols="4" border="false" image="Numeros cuadro magicoooo-resized.jpg">
+    <style />
+    <shaper class="@Rectangular" cols="4" rows="4" />
+   </cells>
+   <scramble times="31" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="Menu-resized.jpg" file="menu-resized.jpg" />
+  <media name="Numeros cuadro magicoooo-resized.jpg" file="numeros_cuadro_magicoooo-resized.jpg" />
+ </mediaBag>
+</JClicProject>
+
